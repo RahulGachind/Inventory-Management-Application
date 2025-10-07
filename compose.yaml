@@ -1,0 +1,92 @@
+name: test-inventory
+
+services:
+  mysqldb:
+    container_name: inventory-mysql
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: blend_n_inventory
+      MYSQL_USER: admin
+      MYSQL_PASSWORD_FILE: /run/secrets/db_admin_password
+      MYSQL_ROOT_PASSWORD_FILE: /run/secrets/db_root_password
+    ports:
+      - "3308:3306"
+    volumes:
+      - inventory-data:/var/lib/mysql
+      - ./db/data.sql:/docker-entrypoint-initdb.d/1.sql
+    networks:
+      - app-network
+    secrets:
+      - db_root_password
+      - db_admin_password
+    # healthcheck:
+    #   test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+    #   interval: 5s
+    #   retries: 10
+
+  backend:
+    image: blend-n-server:1.0.0
+    # build:
+    #   context: ./Inventory-server
+    ports:
+      - "3152:3152"
+    restart: unless-stopped
+    secrets:
+      - db_root_password
+      - jwt_secret_key
+      - hash_salt
+    environment:
+      NODE_ENV: production
+      PORT: 3152
+      DB_HOST: mysqldb
+      DB_NAME: blend_n_inventory
+      DB_USERNAME: root
+      DB_PORT: 3306
+      DB_PASSWORD: /run/secrets/db_root_password
+      JWT_SECRET_KEY: /run/secrets/jwt_secret_key
+      JWT_ISSUER: BLEND_N
+      SALT: /run/secrets/hash_salt
+    container_name: inventory-backend
+    depends_on:
+      - mysqldb
+    networks:
+      - app-network
+    # volumes:
+    # - backend:/app/logs
+
+  frontend:
+    image: blend-n-web:1.0.0
+    # build:
+    #   context: ./Inventory-web
+    #   args:
+    #     VITE_API_BASE_URL: http://localhost:3152/api/
+    restart: unless-stopped
+    secrets:
+      - encryption_key
+    ports:
+      - "3512:3512"
+    container_name: inventory-frontend
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+volumes:
+  inventory-data:
+
+networks:
+  app-network:
+    driver: bridge
+
+secrets:
+  db_root_password:
+    file: ./secrets/mysql_root_password.txt
+  db_admin_password:
+    file: ./secrets/mysql_admin_password.txt
+  jwt_secret_key:
+    file: ./secrets/jwt_secret_key.txt
+  hash_salt:
+    file: ./secrets/hash_salt.txt
+  encryption_key:
+    file: ./secrets/encryption_key.txt
