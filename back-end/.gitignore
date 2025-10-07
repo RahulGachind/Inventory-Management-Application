@@ -1,0 +1,22 @@
+# Node.js files
+node_modules
+logs
+.env*
+
+# Build artifacts
+build/
+dist/
+
+# Dependency lock files
+package-lock.json
+
+# Editor stuff
+.vscode/
+.idea/
+
+# Other files
+src/helpers/regex.txt
+webConfig.js
+.prettierrc
+practice.js
+nodemon.json

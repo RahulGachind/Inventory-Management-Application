@@ -1,0 +1,12 @@
+.alert {
+    opacity: 1;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.alert.hide {
+    opacity: 0;
+}
+
+.alert-border {
+    border-radius: 0.75rem 0.75rem 0rem 0rem;
+}

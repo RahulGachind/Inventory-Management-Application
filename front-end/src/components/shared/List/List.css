@@ -1,0 +1,28 @@
+.list-item-left,
+.list-item-right {
+    padding: 0.5rem;
+    overflow: hidden;
+    resize: none;
+    border-width: 1px;
+    border-color: var(--app-primary);
+}
+
+.list-item-left {
+    display: list-item;
+    width: 40%;
+    border-start-start-radius: 0.5rem;
+    border-end-start-radius: 0.5rem;
+}
+
+.list-item-right {
+    display: list-item;
+    width: 60%;
+    border-start-end-radius: 0.5rem;
+    border-end-end-radius: 0.5rem;
+}
+
+.list-item:focus {
+    outline: none;
+}
+
+/* editable list class */

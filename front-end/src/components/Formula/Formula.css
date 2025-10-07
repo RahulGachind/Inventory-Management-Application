@@ -1,0 +1,13 @@
+.formula-container,
+.formula-container-disabled {
+    width: 100%;
+    border-radius: 0.375rem;
+}
+
+.formula-container{
+    border: 1px solid var(--app-primary);
+}
+
+.formula-container-disabled{
+    border: 1px solid var(--app-highlight);
+}

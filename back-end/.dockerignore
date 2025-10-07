@@ -1,0 +1,12 @@
+node_modules
+logs
+dist
+.prettierrc
+nodemon.json
+practice.js
+.vscode
+Dockerfile
+.dockerignore
+.env*
+*.md
+.git

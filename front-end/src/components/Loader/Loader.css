@@ -1,0 +1,138 @@
+/* Common loader */
+
+.loader {
+    font-weight: bold;
+    font-family: monospace;
+    display: inline-grid;
+    font-size: 18px;
+    justify-content: center;
+}
+.loader:before,
+.loader:after {
+    content: var(--loader-message);
+    grid-area: 1/1;
+    -webkit-mask-size: 1.5ch 100%, 100% 100%;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: l36-1 1s infinite;
+}
+.loader:before {
+    -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+}
+.loader:after {
+    -webkit-mask-image: linear-gradient(#000 0 0);
+    animation: l36-1 1s infinite, l36-2 0.2s infinite cubic-bezier(0.5, 200, 0.5, -200);
+}
+
+@keyframes l36-1 {
+    0% {
+        -webkit-mask-position: 0 0, 0 0;
+    }
+    20% {
+        -webkit-mask-position: 0.5ch 0, 0 0;
+    }
+    40% {
+        -webkit-mask-position: 100% 0, 0 0;
+    }
+    60% {
+        -webkit-mask-position: 4.5ch 0, 0 0;
+    }
+    80% {
+        -webkit-mask-position: 6.5ch 0, 0 0;
+    }
+    100% {
+        -webkit-mask-position: 2.5ch 0, 0 0;
+    }
+}
+@keyframes l36-2 {
+    100% {
+        transform: translateY(0.2px);
+    }
+}
+
+
+/* .loader-container {
+	height: 100%;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.loader-icon{
+  height: 5rem;
+  width: 5rem;
+}
+
+.newtons-cradle {
+  --uib-size: 50px;
+  --uib-speed: 1.2s;
+  --uib-color: #474554;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--uib-size);
+  height: var(--uib-size);
+}
+
+.newtons-cradle__dot {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  width: 25%;
+  transform-origin: center top;
+}
+
+.newtons-cradle__dot::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 25%;
+  border-radius: 50%;
+  background-color: var(--uib-color);
+}
+
+.newtons-cradle__dot:first-child {
+  animation: swing var(--uib-speed) linear infinite;
+}
+
+.newtons-cradle__dot:last-child {
+  animation: swing2 var(--uib-speed) linear infinite;
+}
+
+@keyframes swing {
+  0% {
+    transform: rotate(0deg);
+    animation-timing-function: ease-out;
+  }
+
+  25% {
+    transform: rotate(70deg);
+    animation-timing-function: ease-in;
+  }
+
+  50% {
+    transform: rotate(0deg);
+    animation-timing-function: linear;
+  }
+}
+
+@keyframes swing2 {
+  0% {
+    transform: rotate(0deg);
+    animation-timing-function: linear;
+  }
+
+  50% {
+    transform: rotate(0deg);
+    animation-timing-function: ease-out;
+  }
+
+  75% {
+    transform: rotate(-70deg);
+    animation-timing-function: ease-in;
+  }
+} */

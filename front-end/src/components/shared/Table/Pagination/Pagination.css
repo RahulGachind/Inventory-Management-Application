@@ -1,0 +1,31 @@
+.pagination-item,
+.pagination-item-disabled {
+    padding: 0.5rem 1rem 0.5rem 1rem;
+}
+
+.pagination-item-disabled {
+    background-color: var(--app-highlight-light);
+}
+
+.pagination-input {
+    width: 3.5rem;
+    text-align: center;
+    font-weight: 600;
+    font-size: small;
+}
+
+.pagination-error {
+    width: 100%;
+    text-align: center;
+    position: absolute;
+    color: var(--app-error);
+    font-size: x-small;
+    bottom: -1rem;
+    left: 0.25rem;
+}
+
+/* PSEUDO */
+
+.pagination-item:hover {
+    background-color: var(--app-highlight-light);
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 24.1.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" baseProfile="basic" id="Layer_1_1_"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 50 50"
+	 xml:space="preserve">
+<polygon style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" points="15,1.906 
+	11.002,4.214 11,4.213 10.999,8.835 35,22.691 39,20.381 39,15.762 "/>
+<polygon style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" points="15,27.309 
+	11.002,29.617 11,29.616 10.999,34.238 35,48.094 39,45.785 39,41.166 "/>
+<polygon style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" points="15,14.608 
+	11.002,16.916 11,16.914 10.999,21.537 35,35.392 39,33.083 39,28.464 "/>
+<polyline style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" points="39,15.762 
+	35,18.072 35,22.691 "/>
+<line style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" x1="35" y1="18.072" x2="11.002" y2="4.214"/>
+<polyline style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" points="39,28.464 
+	35,30.774 35,35.392 "/>
+<line style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" x1="35" y1="30.774" x2="11.002" y2="16.916"/>
+<polyline style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" points="39,41.166 
+	35,43.475 35,48.094 "/>
+<line style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;" x1="35" y1="43.475" x2="11.002" y2="29.617"/>
+<path d="M15,1.91l24,13.85v4.62l-4,2.31L11,8.83V4.21L15,1.91 M15.001,0.756l-0.499,0.287l-4,2.3L10,3.631V4.21v4.62v0.577
+	l0.5,0.289l24,13.86l0.5,0.289l0.5-0.289l4-2.31l0.5-0.289V20.38v-4.62v-0.578l-0.5-0.289l-24-13.85L15.001,0.756L15.001,0.756z"/>
+<path d="M15,27.31l24,13.86v4.61l-4,2.31L11,34.24v-4.62L15,27.31 M15,26.155l-0.5,0.289l-4,2.31L10,29.043v0.577v4.62v0.578
+	l0.5,0.289l24,13.85l0.5,0.289l0.5-0.289l4-2.31l0.5-0.289V45.78v-4.61v-0.577l-0.5-0.289l-24-13.86L15,26.155L15,26.155z"/>
+<path d="M15,14.61l24,13.85v4.62l-4,2.31L11,21.54v-4.62L15,14.61 M15,13.455l-0.5,0.289l-4,2.31L10,16.343v0.577v4.62v0.578
+	l0.5,0.289l24,13.85l0.5,0.289l0.5-0.289l4-2.31l0.5-0.289V33.08v-4.62v-0.578l-0.5-0.289l-24-13.85L15,13.455L15,13.455z"/>
+</svg>
